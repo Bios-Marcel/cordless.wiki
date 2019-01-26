@@ -11,7 +11,7 @@ Currently the navigation is solely via your keyboard.
 | Focus channel container | Alt+C | Everywhere |
 | Focus message input | Alt+M | Everywhere |
 | Focus message container | Alt+T | Everywhere |
-| Toggle command view | Character `:` | Everywhere |
+| Toggle command view | Alt+Dot | Everywhere |
 | Focus command output | Ctrl+O | When command view is open |
 | Focus command input | Ctrl+I | When command view is open |
 | Edit last message | ArrowUp | When message input is focused |
