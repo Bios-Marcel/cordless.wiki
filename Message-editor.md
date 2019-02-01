@@ -11,7 +11,7 @@ Currently it is not a finished widget. Here is list of shortcuts and replacement
 | Jump to beginning | Ctrl+A -> Left | Will be replaced by `Pos1` |
 | Jump to end | Ctrl+A -> Right | Will be replaced by `End` |
 | Select word to left | Ctrl+Shift+Left | |
-| Jump one word to the left | Ctrl+Shift+Left -> Left | Will be replaced by `Ctrl+Left` |
+| Jump one word to the left | Ctrl+Left | |
 | Select word to right | Ctrl+Shift+Right | |
-| Jump one word to the right | Ctrl+Shift+Right -> Right | Will be replaced by `Ctrl+right` |
+| Jump one word to the right | Ctrl+Right | |
 | Send message | Alt + Enter (Doesn't work well on windows) | Replacement needs to be decided on |
