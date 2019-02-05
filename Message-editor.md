@@ -4,11 +4,11 @@ Currently it is not a finished widget. Here is list of shortcuts and replacement
 
 | Action | Shortcut | Notes |
 | - | - | - |
-| Delete left | Backspace | |
-| Delete Right | | Will be on `Delete` |
-| Delete Selection | Backspace | Will alternatively be on `Delete` |
-| Select all | Ctrl+A | |
-| Jump to beginning | Ctrl+A -> Left | Will be replaced by `Pos1` |
+| Delete left | <kbd>Backspace</kbd> | |
+| Delete Right | Not yet implemented | Will be on `Delete` |
+| Delete Selection | <kbd>Backspace</kbd> | Will alternatively be on `Delete` |
+| Select all | <kbd>Ctrl+A</kbd> | |
+| Jump to beginning | <kbd>Ctrl</kbd>+<kbd>A</kbd> -> <kbd>Left</kbd> | Will be replaced by `Pos1` |
 | Jump to end | Ctrl+A -> Right | Will be replaced by `End` |
 | Select word to left | Ctrl+Shift+Left | |
 | Jump one word to the left | Ctrl+Left | |
