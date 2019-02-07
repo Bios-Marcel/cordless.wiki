@@ -54,15 +54,22 @@ If set to `true`, this will show a header above the chat. The header contains th
 
 The default value is `true`
 
+### ShowUserContainer
 
-# TODO:
-	<!--//ShowUserContainer decides wether the user container is part of the
-	//layout or not.
-	ShowUserContainer bool
-	//UseFixedLayout defines whether the FixedSizeLeft and FixedSizeRight
-	//values will be applied or not.
-	UseFixedLayout bool
-	//FixedSizeLeft determines the size of the guilds/channels/friends
+Type: Boolean (`true` / `false`)
+
+If set to `true`, the user container on the right side will show up.
+This can also be toggled via the shortcut mentioned at: [Navigation](https://github.com/Bios-Marcel/cordless/wiki/Navigation)
+
+### UseFixedLayout
+
+Type: Boolean (`true` / `false`)
+
+If set to `true`, the values of `FixedSizeLeft` and `FixedSizeRight` will be applied to
+the UI components on the left and the right.
+
+	
+<!--//FixedSizeLeft determines the size of the guilds/channels/friends
 	//container on the left side of the layout.
 	FixedSizeLeft int
 	//FixedSizeRight defines the size of the users container on the right.
