@@ -1,0 +1,1 @@
+The ChatView is the component that displays the messages of the channel that you are currently looking at.
