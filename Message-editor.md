@@ -5,8 +5,8 @@ Currently it is not a finished widget. Here is list of shortcuts and replacement
 | Action | Shortcut | Notes |
 | - | - | - |
 | Delete left | <kbd>Backspace</kbd> | |
-| Delete Right | Not yet implemented | Will be on `Delete` |
-| Delete Selection | <kbd>Backspace</kbd> | Will alternatively be on `Delete` |
+| Delete Right | Delete | |
+| Delete Selection | <kbd>Backspace</kbd> or <kbd>Delete</kbd> | |
 | Select all | <kbd>Ctrl+A</kbd> | |
 | Jump to beginning | <kbd>Ctrl</kbd>+<kbd>A</kbd> -> <kbd>Left</kbd> | Will be replaced by `Pos1` |
 | Jump to end | <kbd>Ctrl+A</kbd> -> <kbd>Right</kbd> | Will be replaced by `End` |
