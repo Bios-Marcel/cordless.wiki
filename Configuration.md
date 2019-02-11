@@ -6,7 +6,7 @@ Cordless gives access to all available settings via it's configuration file. In 
 
 Type: string (Arbitrary sequence of ascii characters)
 
-The token is necessary for login. It's basically the code that you get from combining username and password, which then acts as a key. You shouldn't ever have to touch this, simply login in when cordless prompts you to do so. Possibly use the token method instead of email and password.
+The token is necessary for login. It's basically the code that you get from combining email and password, which then acts as a key. You shouldn't ever have to touch this, simply login in when cordless prompts you to do so. Possibly use the token method instead of email and password.
 
 ### Times
 
