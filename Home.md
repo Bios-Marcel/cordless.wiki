@@ -3,6 +3,7 @@ Welcome to the cordless wiki!
 ## You are a contributor
 
 Useful resources:
+* [Learning Go](../Learning-go)
 * [Writing tests](../Writing-tests)
 * [CI](../CI)
 
