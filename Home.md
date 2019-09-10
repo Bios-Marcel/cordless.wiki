@@ -9,6 +9,12 @@ Useful resources:
 
 ## You are a user
 
+Useful resources:
+* [Configuration](/Bios-Marcel/cordless/wiki/Configuration)
+* [What terminal should you use?](/Bios-Marcel/cordless/wiki/What-Terminal-should-you-use%3F)
+* [Themes](/Bios-Marcel/cordless/wiki/Themes)
+
+
 The usage documentation is meant to be viewed via cordless itself. Please open cordless, press <kbd>Alt</kbd> + <kbd>.</kbd> and run the command `manual`.
 
 All topics not related directly to the usage of cordless can be found in this wiki, the readme or nowhere.
