@@ -1,3 +1,11 @@
+Depending on your client / browser, retrieving your token might be different
+
+## Firefox
+
+TODO
+
+## Chromium based browsers and discord
+
 - Press `CTRL+SHIFT+I` (or `COMMAND+SHIFT+I` if you are on Mac OS)
 
 ![Default window](https://user-images.githubusercontent.com/19377618/53696114-2b3fda00-3dc4-11e9-9111-50a1e77ca838.png)
