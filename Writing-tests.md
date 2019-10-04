@@ -1,6 +1,6 @@
 Cordless has reached the point, at which you touch one line and break another. This is pretty normal with software that grows. Especially if done in a sloppy way as with cordless. Tests help this a lot, as accidentally breaking tested code is much more unlikely.
 
-Overall, I'd categorize the things to test in three biog categories:
+Overall, I'd categorize the things to test in three big categories:
 
 ## Code unrelated to Backend and Frontend
 
