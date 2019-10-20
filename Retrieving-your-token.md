@@ -2,7 +2,7 @@ If your browser of choice has a different way of retrieving the token, feel free
 
 # Chrome / Firefox / Discord App
 
-Open your browsers developer tools On Chrome and Firefox this should work by hitting <key>F12</key>.
+Open your browsers developer tools. If you are using Chrome and Firefox this should work by hitting <key>F12</key>.
 The Discord App requires you to hit <key>Ctrl</key>+<key>Shift</key>+<key>I</key> instead. This might differ depending on your OS though.
 
 After you've opened the developer console, go to the `Network` tab and select `XHR` requests only.
