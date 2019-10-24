@@ -2,7 +2,7 @@ Cordless has a very basic scripting interface that exposes predefined
 events and offers some globally callable functions.
 
 Scripts can simply be dumped into the subfolder `scripts` of the cordless
-configuration folder. Every file ending on `.js?` will be parsed as a
+configuration folder. Every file ending on `.js` will be parsed as a
 cordless script. Whether the file is in a subdirectory or not, doesn't
 matter at all.
 
