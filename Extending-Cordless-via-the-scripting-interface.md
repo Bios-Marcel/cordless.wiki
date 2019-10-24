@@ -1,6 +1,59 @@
-Cordless has a very basic scripting interface that exposes predefined events.
-Scripts can simply be dumped into the subfolder `scripts` of the cordless
-configuration folder.
+Cordless has a very basic scripting interface that exposes predefined
+events and offers some globally callable functions.
 
-An example can be found here:
+Scripts can simply be dumped into the subfolder `scripts` of the cordless
+configuration folder. Every file ending on `.js?` will be parsed as a
+cordless script. Whether the file is in a subdirectory or not, doesn't
+matter at all.
+
+A simple example can be found here:
 [Kaomoji](https://github.com/Bios-Marcel/cordless-kaomoji)
+
+## Available callbacks
+
+### onMessageSend
+
+Gets called as soon as the cordless user submits a message for sending
+and allows for manipulating the message to be sent.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| message | The text, which was meant to be sent to the current channel. |
+
+**Return value**
+
+The return value is just a single string which will be the message
+that's gonna be sent in place of the value of the `message` parameter. If
+you want the message to remain unchanged, just return the `message` parameter.
+
+### onMessageReceive
+
+**TODO**
+
+### onMessageDelete
+
+**TODO**
+
+## Available global functions
+
+### triggerNotification
+
+**TODO**
+
+### printToConsole
+
+**TODO**
+
+### printLineToConsole
+
+**TODO**
+
+### getCurrentGuild
+
+**TODO**
+
+### getCurrentChannel
+
+**TODO**
