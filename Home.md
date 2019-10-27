@@ -15,7 +15,7 @@ wiki, the readme or nowhere in case they haven't been documented yet.
 ## Extending Cordless
 
 ### Contributing to Cordless
-* [Learning how to use github] (https://guides.github.com/activities/hello-world/)
+* [Learning how to use github](https://guides.github.com/activities/hello-world/)
 * [Learning Go](/Bios-Marcel/cordless/wiki/Learning-go)
 * [Writing tests](/Bios-Marcel/cordless/wiki/Writing-tests)
 * [Learning the build system CI](/Bios-Marcel/cordless/wiki/CI)
