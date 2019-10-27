@@ -6,6 +6,11 @@ configuration folder. Every file ending on `.js` will be parsed as a
 cordless script. Whether the file is in a subdirectory or not, doesn't
 matter at all.
 
+Scripts are running synchronized. There can't be two calls to one script at
+the same time, since scripts can contain global state. A script only gets
+called on a specific event if it actually contains the given callback for
+that event.
+
 A simple example can be found here:
 [Kaomoji](https://github.com/Bios-Marcel/cordless-kaomoji)
 
