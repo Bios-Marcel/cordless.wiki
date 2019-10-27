@@ -1,4 +1,4 @@
-If you know of a different way to retrieve a token, or you can't get the methods listed here working, Please make an issue.
+If you know of a different way to retrieve a token, or you can't get the methods listed here working, please make an issue.
 
 # Using Developer Tools
 
