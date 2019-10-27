@@ -1,9 +1,40 @@
-If your browser of choice has a different way of retrieving the token, feel free to edit this page.
+If you know of a different way to retrieve a token, or you can't get the methods listed here working, Please make an issue.
 
-# Chrome / Firefox / Discord App
+# Using Developer Tools
 
-Open your browsers developer tools. If you are using Chrome and Firefox this should work by hitting <key>F12</key>.
-The Discord App requires you to hit <key>Ctrl</key>+<key>Shift</key>+<key>I</key> instead. This might differ depending on your OS though.
+### Open the developer tools (Chrome/Firefox/Discord App)
+There are multiple ways of opening developer tools, here's a list of the three most common:
 
-After you've opened the developer console, go to the `Network` tab and select `XHR` requests only.
-Choose one of the XHR requests and check the `Request Header` in the `Headers` tab. There should be a field called `Authorization` which contains your token. If you can't find the token, try another request. Not every request necessarily must have a token.
+* <b>If using discord client or browser:</b> Press the key combination <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>i</kbd>
+* <b>If using browser:</b> Press the function key <kbd>F12</kbd>
+* <b>If using browser:</b> Click the menu icon in the top right corner -> go down to more tools/developer tools -> toggle developer tools
+
+### Open Network tab
+
+* Look towards the top right of the window
+* You should see a view of [Elements] [Console] [Sources] [Network] [Performance] [>>]
+* Click on the Network tab
+
+### Filter network view by XHR 
+
+* Look below where you selected Network
+* You should see a view of [All] [XHR] [JS] [CSS] [Img] [Media] [Font] [Doc] [WS] [Manifest] [Other]
+* Click XHR
+
+### Reload the page 
+
+* <b>If using discord client:</b> Press the key combination <kbd>ctrl</kbd> + <kbd>r</kbd> 
+* <b>If using browser:</b> Press the key combination <kbd>F5</kbd>
+* You should see a list of things including: region, player, messages?limit=50, if so continue to next step
+
+### View on messages?limit=50
+
+* Click on messages?limit=50 
+* You should see a little tabbed area with [Headers] [Preview] [Response] [Cookies] [Timing]
+* Click on headers
+
+### Grab authorization header
+
+* In the headers tab, scroll down until you see <b>Request Headers</b>
+* Look for the header <b>authorization: </b>
+* Copy what comes after that authorization header, if you are using a 2FA account it will start off with mfa.
