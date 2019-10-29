@@ -8,7 +8,8 @@ Another common reason is, that your terminal emulator is capturing specific key 
 
 This can be solved by doing one of the following:
 
-* Changing the shortcuts in cordless
+* [Changing the shortcuts in cordless](
+In order to see the full documentation for the configuration, check out the `man configuration` command within cordless.)
 * Reconfiguring your terminal emulator to not register the shortcuts that you need for cordless
 * [Getting a different terminal emulator](https://github.com/Bios-Marcel/cordless/wiki/What-Terminal-should-you-use%3F)
 
