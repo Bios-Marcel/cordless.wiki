@@ -15,10 +15,10 @@ wiki, the readme or nowhere in case they haven't been documented yet.
 ## Extending Cordless
 
 ### Contributing to Cordless
-* [Learning how to use github](https://guides.github.com/activities/hello-world/)
+* [Learning how to use GitHub](https://guides.github.com/activities/hello-world/)
 * [Learning Go](/Bios-Marcel/cordless/wiki/Learning-go)
 * [Writing tests](/Bios-Marcel/cordless/wiki/Writing-tests)
-* [Learning the build system CI](/Bios-Marcel/cordless/wiki/CI)
+* [Learning the build pipeline](/Bios-Marcel/cordless/wiki/CI)
 
 ### Customisation
 * [Scripting Interface](/Bios-Marcel/cordless/wiki/Extending-Cordless-via-the-scripting-interface)
