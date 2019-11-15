@@ -4,7 +4,7 @@ In order to see the full documentation for the configuration, check out the `man
 
 ## Shortcuts
 
-Unlike the normal configuration, shortcuts are changeable via a handy dialog. This dialog can either be called from within cordless via <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> or on startup by calling:
+Unlike the normal configuration, shortcuts are changeable via a handy dialog. This dialog can either be called from within cordless via <kbd>Ctrl</kbd> + <kbd>K</kbd> or on startup by calling:
 
 ```shell
 cordless --shortcut-dialog
