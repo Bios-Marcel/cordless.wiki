@@ -4,7 +4,7 @@ This page shows some well known problems and their solutions, workaround or expl
 
 A common reason is, that your <kbd>Caps Lock</kbd> key is activated. Sadly cordless can't differentiate between <kbd>Shift</kbd> an <kbd>Caps Lock</kbd>, so make sure you aren't activating it by accident.
 
-Another common reason is, that your terminal emulator is capturing specific key combinations instead of forwarding those to cordless.
+Another common reason is, that your terminal emulator is capturing specific key combinations instead of forwarding those to cordless. On top of that, some systems have some shortcuts pre-defined, therefore cordless can't use them. Since I am working on Linux, it might happen that I chose defaults that don't work for you.
 
 This can be solved by doing one of the following:
 
