@@ -16,6 +16,17 @@ A simple example can be found here:
 
 ## Available callbacks
 
+### init
+
+The `init` callback is a special callback that will only be called once
+and then be removed from the scripting engine. Therefore you can't ever
+manually call this method, as it will result in an `undefined method`
+error. The method takes no parameters and doesn't return anything.
+It can be used in order to setup the global state of your script. This
+is useful, as it will avoid having to always write lazy initialisation
+code or even keep repeating certain things every time a callback has
+been executed.
+
 ### onMessageSend
 
 Gets called as soon as the cordless user submits a message for sending
