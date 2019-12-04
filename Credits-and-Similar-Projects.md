@@ -13,30 +13,30 @@ Jetbrains provides cordless developers with powerful tools and integration with 
 # Similar Projects
 ***
 note: this list is incomplete and not constantly maintained, suggestions are welcomed.
-### Terminal-discord **[\[Latest\]](https://github.com/xynxynxyn/terminal-discord/commits/master)**
+### Terminal-discord
 
 > A simple terminal based client for Discord using the discord.js API with a minimal look and UI.
 
 [Author](https://github.com/xynxynxyn) | [Repository](https://github.com/xynxynxyn/terminal-discord)
 
-### Discurses **[\[Latest\]](https://github.com/topisani/Discurses/commits/master)**
+### Discurses
 
 > A CLI for discord, written in Python. The name is a combination of discord and curses, as in the terminal interface library.
 
 [Author](https://github.com/topisani) | [Repository](https://github.com/topisani/Discurses)
 
-### Discline **[\[Latest\]](https://github.com/mitchweaver/Discline/commits/master)**
+### Discline
 
 > N/A
 
 [Author](https://github.com/MitchWeaver) | [Repository](https://github.com/MitchWeaver/Discline)
 
-### Discord-term **[\[Latest\]](https://github.com/cloudrex/discord-term)**
+### Discord-term
 
 > An extensible Discord terminal client. Can be used with bot or user tokens.
 
 [Author](https://github.com/cloudrex) | [Repository](https://github.com/cloudrex/discord-term)
-### 6cord **[\[Latest\]](https://gitlab.com/diamondburned/6cord/commits/master)**
+### 6cord
 
 > N/A
 
