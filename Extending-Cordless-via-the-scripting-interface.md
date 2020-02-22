@@ -64,12 +64,16 @@ you want the message to remain unchanged, just return the `message` parameter.
 
 ### printLineToConsole
 
-**TODO**
+This function can be used to print text to the cordless console.
 
 ### getCurrentGuild
 
-**TODO**
+This function can be called at any time and returns the ID of the currently selected guild. Note, that the currently selected channel must not be part of the selected guild and therefore might differ from the guild in the channel returned by `getCurrentChannel`.
+
+This function doesn't have any parameters.
 
 ### getCurrentChannel
 
-**TODO**
+This function can be called at any time and returns the ID of the currently selected channel.
+
+This function doesn't have any parameters.
