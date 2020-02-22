@@ -14,6 +14,8 @@ that event.
 A simple example can be found here:
 [Kaomoji](https://github.com/Bios-Marcel/cordless-kaomoji)
 
+If a function is marked with `UNSTABLE API`, that means the return values or even parameters might change at a later point in time.
+
 ## Available callbacks
 
 ### init
@@ -46,34 +48,107 @@ you want the message to remain unchanged, just return the `message` parameter.
 
 ### onMessageReceive
 
-**TODO**
+This callback gets called whenever a message is received in any guild or private chat.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| message | An object representing the received message. |
+
+**Return value**
+
+### onMessageEdit (UNSTABLE API)
+
+This callback gets called whenever a message is edited in any guild or private chat.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| message | An object representing the edited version of the message. |
+
+**Return value**
 
 ### onMessageDelete
 
-**TODO**
+This callback gets called whenever a message is deleted in any guild or private chat.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| message | An object representing the deleted message. |
+
+**Return value**
+
+*None*
 
 ## Available global functions
 
 ### triggerNotification
 
-**TODO**
+This function can be used to trigger a notification in the users system. On Windows 10 for example, this would show a so called "toast".
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| title | The title of the notification. |
+| text | The main content of the notification. |
+
+**Return value**
+
+*None*
 
 ### printToConsole
 
-**TODO**
+This function can be used to print text to the cordless console.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| text | The text, which will be printed to the console. |
+
+**Return value**
+
+*None*
 
 ### printLineToConsole
 
-This function can be used to print text to the cordless console.
+This function can be used to print text to the cordless console and also appending a newline.
+
+**Parameters**
+
+| Name | Description |
+| - | - |
+| text | The text, which will be printed to the console. |
+
+**Return value**
+
+*None*
 
 ### getCurrentGuild
 
-This function can be called at any time and returns the ID of the currently selected guild. Note, that the currently selected channel must not be part of the selected guild and therefore might differ from the guild in the channel returned by `getCurrentChannel`.
+This function returns the ID of the currently selected guild. Note, that the currently selected channel must not be part of the selected guild and therefore might differ from the guild in the channel returned by `getCurrentChannel`.
 
-This function doesn't have any parameters.
+**Parameters**
+
+*None*
+
+**Return value**
+
+A string representing the ID of the currently selected guild.
 
 ### getCurrentChannel
 
-This function can be called at any time and returns the ID of the currently selected channel.
+This function returns the ID of the currently selected channel. Selecting meaning the channel that the cordless user is currently viewing.
 
-This function doesn't have any parameters.
+**Parameters**
+
+*None*
+
+**Return value**
+
+A string representing the ID of the currently selected (loaded) channel
