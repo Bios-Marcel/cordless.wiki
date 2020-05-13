@@ -6,7 +6,7 @@ Some terminals that are horrible in their default configuration might still work
 I personally use https://github.com/thestinger/termite/ , which is a simple VTE-based terminal.
 
 ## Mac OS
-TODO
+When using `Terminal.app` on a Mac, in Preferences -> Keyboard check the "Use Option as Meta key" to make the alt- keybindings work successfully.
 
 ## Windows
 
