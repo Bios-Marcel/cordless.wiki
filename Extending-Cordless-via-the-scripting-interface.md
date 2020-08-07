@@ -24,8 +24,8 @@ The `init` callback is a special callback that will only be called once
 and then be removed from the scripting engine. Therefore you can't ever
 manually call this method, as it will result in an `undefined method`
 error. The method takes no parameters and doesn't return anything.
-It can be used in order to setup the global state of your script. This
-is useful, as it will avoid having to always write lazy initialisation
+It can be used in order to set up the global state of your script. This
+is useful, as it will avoid having to always write lazy initialization
 code or even keep repeating certain things every time a callback has
 been executed.
 
@@ -42,13 +42,13 @@ and allows for manipulating the message to be sent.
 
 **Return value**
 
-The return value is just a single string which will be the message
-that's gonna be sent in place of the value of the `message` parameter. If
-you want the message to remain unchanged, just return the `message` parameter.
+The return value is going to be a string that is the content of the message that the user sent to the channel.
+You can modify the message by returning a different `message` value.
+If you want the message to remain unchanged, just return the same `message` value.
 
 ### onMessageReceive
 
-This callback gets called whenever a message is received in any guild or private chat.
+This callback gets called whenever a message is received in any guild or DM.
 
 **Parameters**
 
@@ -57,6 +57,8 @@ This callback gets called whenever a message is received in any guild or private
 | message | An object representing the received message. |
 
 **Return value**
+
+*None*
 
 ### onMessageEdit (UNSTABLE API)
 
@@ -69,6 +71,8 @@ This callback gets called whenever a message is edited in any guild or private c
 | message | An object representing the edited version of the message. |
 
 **Return value**
+
+*None*
 
 ### onMessageDelete
 
