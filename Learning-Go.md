@@ -7,6 +7,6 @@ Compared to most other languages, the things that will actually be new to you, i
 
 The best resource for learning Go is probably the official tutorial, called the "Go Tour". You can [go through it here ](https://tour.golang.org/welcome/1). It's a little interactive tutorial that teaches you the elements of the language.
 
-If you ever have a question or wonder how to do stuff, just use your search engine, since most basic questions have already been answered on stackoferflow.com and the likes. If you need more specific help, feel free to ask on the [cordless Discord server](https://discord.gg/fxFqszu).
+If you ever have a question or wonder how to do stuff, just use your search engine, since most basic questions have already been answered on stackoverflow.com and the likes. If you need more specific help, feel free to ask on the [cordless Discord server](https://discord.gg/fxFqszu).
 
 Have fun and good luck ;)
