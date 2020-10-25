@@ -18,7 +18,8 @@ wiki, the readme or nowhere in case they haven't been documented yet.
 * [Learning how to use GitHub](https://guides.github.com/activities/hello-world/)
 * [Learning Go](/Bios-Marcel/cordless/wiki/Learning-go)
 * [Writing tests](/Bios-Marcel/cordless/wiki/Writing-tests)
-* [Learning the build pipeline](/Bios-Marcel/cordless/wiki/CI)
+* [Debugging](/Bios-Marcel/cordless/wiki/debugging)
+* [Understanding the build pipeline](/Bios-Marcel/cordless/wiki/CI)
 
 ### Customisation
 * [Scripting Interface](/Bios-Marcel/cordless/wiki/Extending-Cordless-via-the-scripting-interface)
